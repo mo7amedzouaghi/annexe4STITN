@@ -8,7 +8,7 @@ cd _source
 python3 sync_guide.py ../../guidesti
 ```
 
-`build.py` reconstruit l'ancienne annexe (avant 2026) : ne plus l'utiliser pour publier.
+`build.py`, `enrichi_*.py` et `hors_annexe.py` reconstruisent l'ancienne annexe (avant 2026) : ne plus les utiliser pour publier ; `hors_annexe.py` a été aligné sur 2026 pour référence.
 
 | Fichier | Contenu |
 |---|---|
